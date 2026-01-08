@@ -1,0 +1,19 @@
+commands for rebuild
+cd android && ./gradlew clean && cd ..
+(oder am besten einzeln)
+eas build -p android --profile development
+
+
+falls nicht im workflow (dh kein Android ordner vorhanden) dann erstmal: 
+npx expo eject
+
+
+Nach neuen Funktionen immer: 
+eas build -p android --profile development
+
+und dann app installieren und testen 
+
+
+IP: const LOCAL_API_URL = 'http://192.168.2.196:8000/translate';
+
+

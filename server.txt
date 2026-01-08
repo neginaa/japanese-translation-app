@@ -1,0 +1,19 @@
+uvicorn app:app --host 0.0.0.0 --port 8000
+
+
+torch: das KI-Berechnungs-Framework
+
+transformers: für das Hugging Face Modell
+
+fastapi: für die API
+
+uvicorn: damit man den Server starten kannst
+
+
+installieren:
+python -m venv venv
+venv\Scripts\activate
+pip install -r requirements.txt
+
+
+
